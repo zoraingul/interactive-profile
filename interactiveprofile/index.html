@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Creator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="main">
+    
+    <div class="form-container">
+      <h2>Create Your Profile</h2>
+      <form id="profileForm">
+        <input type="text" id="name" placeholder="Enter your Name" required>
+        <input type="email" id="email" placeholder="Enter your Email" required>
+        <input type="number" id="age" placeholder="Enter your age" required>
+        <input type="text" id="profile-picture" placeholder="Enter Picture URL (.png or .jpg)" required>
+        <button type="submit">Create Profile</button>
+      </form>
+
+      <div class="button-group">
+        <button class="theme-btn">Theme Toggle</button>
+        <button class="style-btn">Random Style</button>
+        <button class="move-btn">Move Picture</button>
+        <button class="reset-btn">Reset</button>
+      </div>
+    </div>
+
+    <div class="card-container">
+        <div id="profileCard" class="hidden">
+        </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
